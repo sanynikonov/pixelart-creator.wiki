@@ -9,3 +9,5 @@ Simply:
 * Choose 'Upload' button
 * Configure pixelart options and hit the 'Submit' button
 * Download pixelart
+
+![Source example](https://github.com/sanynikonov/pixelart-creator/blob/master/doc/img/source-example.png)  ![](https://github.com/sanynikonov/pixelart-creator/blob/master/doc/img/result-example.png)
